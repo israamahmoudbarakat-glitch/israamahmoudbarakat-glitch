@@ -17,12 +17,10 @@
 - 📹 I create and share content on YouTube.
 - 🌱 I’m always learning, building, and improving as a developer.
 
-### Tools & interests
+### Technologies
 
 <p>
   <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
-  <img alt="Game Development" src="https://img.shields.io/badge/Game%20Development-6A5ACD?style=flat-square&logo=unity&logoColor=white" />
-  <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
   <img alt="YouTube" src="https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white" />
 </p>
 
@@ -30,7 +28,7 @@
 
 I share videos about programming, game development, and the projects I’m working on.
 
-[![Subscribe on YouTube](https://img.shields.io/badge/Subscribe%20on%20YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/channel/UC7nGSNoGP8Ji8n3tDfakevw)
+[![Visit my YouTube channel](https://img.shields.io/badge/Visit%20my%20YouTube%20channel-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/channel/UC7nGSNoGP8Ji8n3tDfakevw)
 
 ---
 
