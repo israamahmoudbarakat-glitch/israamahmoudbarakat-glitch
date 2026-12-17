@@ -1,95 +1,141 @@
-# SUPER DEVELOPER
-
-<h1 align="center">SUPER DEVELOPER</h1>
-<h3 align="center">🎮 GAME DEVELOPER | 💻 C++ PROGRAMMER | 🎥 CONTENT CREATOR</h3>
+<!-- SUPER DEVELOPER | PREMIUM GITHUB PROFILE -->
 
 <p align="center">
-  <b>WELCOME TO MY DIGITAL WORLD!</b>
+  <img src="https://capsule-render.vercel.app/api?type=venom&height=260&color=0:050816,50:003B73,100:00C8FF&text=SUPER%20DEVELOPER&fontSize=55&fontColor=FFFFFF&animation=fadeIn&stroke=00C8FF&strokeWidth=2" width="100%">
 </p>
 
+<h3 align="center">
+  🎮 GAME DEVELOPER • 💻 PROGRAMMER • 🚀 CREATOR
+</h3>
+
 <p align="center">
-  I'm Super Developer, also known as Super_ZIP.
-  <br>
-  I'm passionate about C++ programming, game development, 3D worlds, and technology.
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=00C8FF&center=true&vCenter=true&width=650&lines=Welcome+to+my+digital+world!;C%2B%2B+%7C+C%23+%7C+Python;HTML+%7C+CSS+%7C+JavaScript;Building+games+and+creative+projects!" />
 </p>
 
 ---
 
-## ABOUT ME
+## 👨‍💻 WHO AM I?
 
-- 🎮 Game Developer
-- 💻 C++ Programmer
-- 🌍 Interested in 2D & 3D Game Development
-- 🏗️ Building creative game projects
+I'm **SUPER DEVELOPER**, also known as **Super_ZIP**.
+
+I'm a passionate programmer, game developer, and YouTube content creator who loves turning ideas into reality through code.
+
+- 🎮 Game Development Enthusiast
+- 💻 C++ & C# Programmer
+- 🐍 Python Programmer
+- 🌐 Web Development
 - 🎥 YouTube Content Creator
-- 🚀 Always learning and creating new things
+- 🌍 Exploring the world of 2D & 3D games
+- ⚡ Always learning. Always building.
 
-## PROGRAMMING LANGUAGES & TOOLS
+---
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,git,github,blender,visualstudio,vscode,html" />
-</p>
-
-## GAME DEVELOPMENT
+## ⚡ MY PROGRAMMING LANGUAGES
 
 <p align="center">
-  <img src="https://img.shields.io/badge/3D%20GAME%20DEVELOPMENT-111827?style=for-the-badge&logo=unity&logoColor=white">
-  <img src="https://img.shields.io/badge/C%2B%2B%20GAME%20PROGRAMMING-00599C?style=for-the-badge&logo=cplusplus&logoColor=white">
+  <img src="https://skillicons.dev/icons?i=cpp,cs,python,html,css,js&theme=dark" />
 </p>
 
-My Game Development Interests:
+<p align="center">
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white">
+  <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
+</p>
 
-- 3D Game Development
-- 2D Game Development
+## 🛠️ DEVELOPMENT TOOLS
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,blender,vscode,visualstudio,unity&theme=dark" />
+</p>
+
+---
+
+## 🎮 GAME DEVELOPMENT ZONE
+
+<p align="center">
+  <img src="https://img.shields.io/badge/3D%20GAME%20DEVELOPMENT-050816?style=for-the-badge&logo=unrealengine&logoColor=00C8FF">
+  <img src="https://img.shields.io/badge/GAME%20PROGRAMMING-003B73?style=for-the-badge&logo=cplusplus&logoColor=white">
+  <img src="https://img.shields.io/badge/3D%20MODELING-050816?style=for-the-badge&logo=blender&logoColor=orange">
+</p>
+
+**My Development Interests:**
+
 - Open World Games
-- Game Mechanics
-- Character Design
-- 3D Modeling
-- Animation Systems
+- 3D & 2D Game Development
+- Game Mechanics & Systems
+- Character Design & Animation
+- Game AI
 - C++ Game Programming
+- 3D Modeling with Blender
 
-## MY PROJECTS
+---
 
-<p align="center">
-  🎮 Creating games and experimenting with new ideas.
-  <br>
-  💻 Building projects with C++.
-  <br>
-  🚀 Working on improving my game development skills.
-</p>
+## 🚀 MY PROJECTS
 
-## YOUTUBE CHANNEL
+I love experimenting with code and creating new experiences.
+
+| Category | Focus |
+|---|---|
+| 🎮 Game Development | 2D & 3D Games |
+| 💻 C++ Projects | Programming & Applications |
+| 🐍 Python Projects | Creative Coding |
+| 🌐 Web Development | HTML, CSS & JavaScript |
+| 🎨 3D Design | Blender & Game Assets |
+
+---
+
+## 📺 MY YOUTUBE CHANNEL
 
 <p align="center">
   <a href="https://www.youtube.com/channel/UC7nGSNoGP8Ji8n3tDfakevw">
-    <img src="https://img.shields.io/badge/SUBSCRIBE%20TO%20MY%20CHANNEL-FF0000?style=for-the-badge&logo=youtube&logoColor=white">
+    <img src="https://img.shields.io/badge/YouTube-SUPER%20DEVELOPER-FF0000?style=for-the-badge&logo=youtube&logoColor=white">
   </a>
 </p>
 
-## GITHUB STATISTICS
-
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Super_ZIP&show_icons=true&theme=tokyonight&hide_border=true">
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Super_ZIP&layout=compact&theme=tokyonight&hide_border=true">
-</p>
-
-## CONTRIBUTION STREAK
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Super_ZIP&theme=tokyonight&hide_border=true">
+  <b>Creating • Learning • Sharing • Developing</b>
 </p>
 
 ---
 
-<h2 align="center">DREAM BIG. CODE HARD. BUILD GAMES. 🎮</h2>
+## 📊 GITHUB ANALYTICS
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Super_ZIP&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" width="49%">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Super_ZIP&layout=compact&theme=tokyonight&hide_border=true" width="41%">
+</p>
+
+## 🔥 CONTRIBUTION STREAK
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Super_ZIP&theme=tokyonight&hide_border=true&background=050816&ring=00C8FF&fire=00C8FF&currStreakLabel=00C8FF">
+</p>
+
+---
+
+## 🌌 MY DEVELOPER MOTTO
+
+<h2 align="center">
+  "DON'T JUST PLAY GAMES. BUILD THEM."
+</h2>
+
+<h3 align="center">
+  ⚡ CODE THE FUTURE. CREATE YOUR WORLD. ⚡
+</h3>
 
 <p align="center">
   <b>SUPER DEVELOPER | SUPER_ZIP</b>
 </p>
 
 <p align="center">
-  Thanks for visiting my profile!
+  Thanks for visiting my GitHub profile!
 </p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C8FF,50:003B73,100:050816&height=120&section=footer">
+</p>
+
+<!-- END OF SUPER DEVELOPER PROFILE -->
