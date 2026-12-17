@@ -129,6 +129,21 @@ I love experimenting with code and creating new experiences.
 <p align="center">
   <b>SUPER DEVELOPER | SUPER_ZIP</b>
 </p>
+<!-- SOCIAL MEDIA -->
+
+## 🌐 CONNECT WITH ME
+
+<p align="center">
+  <a href="https://www.youtube.com/channel/UC7nGSNoGP8Ji8n3tDfakevw">
+    <img src="https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white">
+  </a>
+  <a href="https://x.com/Super_HN12">
+    <img src="https://img.shields.io/badge/X-Follow%20Me-000000?style=for-the-badge&logo=x&logoColor=white">
+  </a>
+  <a href="https://github.com/Super_ZIP">
+    <img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white">
+  </a>
+</p>
 
 <p align="center">
   Thanks for visiting my GitHub profile!
